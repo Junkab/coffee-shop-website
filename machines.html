@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MJKDube Brewery machines</title>
+    <link rel="stylesheet" href="design.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+    
+    <!-- my navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="landing.html" class="logo">Coffee Shop</a>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="landing.html">Home</a></li>
+                <li><a href="pick_coffee.html">Picking coffee</a></li>
+                <li><a href="machines.html" class="active">Brewery Machines</a></li>
+                <li><a href="activities.html">Activities & Events</a></li>
+                <li><a href="basket.html">Basket🛒 <span class="cart-count">0</span></a></li>
+                <li><a href="services.html">Unique Services</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- introductory part -->
+    <main class="container">
+        <div class="equipment-header">
+            <h1>Our Brewery Machines</h1>
+            <p>Tools and machines for the perfect brew at home.</p>
+        </div>
+
+        <!-- Filter part -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="espresso">Manual Machines</button>
+            <button class="filter-btn" data-filter="pour-over">Automated Machines</button>
+        </div>
+
+        <!-- machines section -->
+        <div>
+            <div class="equipment-card" data-category="espresso">
+                <img src="image/machine.png" alt="Professional Manual Espresso Machine">
+                <div class="equipment-info">
+                    <h3>Manual Machines</h3>
+                    <p class="price">Mkw 100,000.99</p>
+                    <p>Involves manual workforce to brew coffee.</p>
+                    <div class="tips">
+                        <h4>Usage:</h4>
+                        <p>Require to be applied greese to work well.</p>
+                    </div>
+                    <button class="btn add-to-cart">Buy</button>
+                </div>
+            </div>
+
+            <div class="equipment-card" data-category="pour-over">
+                <img src="image/machine2.png" alt="Advanced Automated Coffee Brewing System">
+                <div class="equipment-info">
+                    <h3>Automated machines</h3>
+                    <p class="price">Mkw 800,000.99</p>
+                    <p>Uses sensors to brew high quality coffee on their own.</p>
+                    <div class="tips">
+                        <h4>Usage:</h4>
+                        <p>Require some technical skills to use efficiently.</p>
+                    </div>
+                    <button class="btn add-to-cart">Buy</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- my footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-section">
+                <h4>The Coffee Shop</h4>
+                <p>Bean Boutique existed for one week.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+                <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
+            </div>
+            <div class="footer-section">
+                <h4>Reach To Us</h4>
+                <p>Chichiri, Blantyre, Malawi</p>
+                <p>Active Mon‑Fri 8am‑5pm</p>
+            </div>
+        </div>
+        <p class="copyright">&copy; MJKDube'S Bean Boutique 2026.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MJKDube bean Boutique activities</title>
+    <link rel="stylesheet" href="design.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- my navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="landing.html" class="logo">Coffee Shop</a>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="landing.html">Home</a></li>
+                <li><a href="pick_coffee.html">Picking Coffee</a></li>
+                <li><a href="machines.html">Brewery Machines</a></li>
+                <li><a href="activities.html" class="active">Activities & Event</a></li>
+                <li><a href="basket.html">Basket🛒 <span class="cart-count">0</span></a></li>
+                <li><a href="services.html">Unique Services</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- introductory part -->
+    <main class="container">
+        <div class="events-header">
+            <h1>Activities & Events</h1>
+            <p>Be part of our brewing Lessons, promotions and gifts.</p>
+        </div>
+
+        <!-- activities section -->
+        <div class="events-grid">
+            <div class="event-card">
+                <img src="image/image5.png"
+                    alt="Coffee Tasting">
+                <div class="event-info">
+                    <span class="event-date">Mon, 20 Jan 2026 · 1–2 PM</span>
+                    <h3>Coffee brewing lessons</h3>
+                    <p class="event-details">Come and learn how to brew coffee proffesionally.</p>
+                    <button class="btn register-btn">Register</button>
+                </div>
+            </div>
+
+            <div class="event-card">
+                <img src="image/image4.png"
+                    alt="Brewing Workshop">
+                <div class="event-info">
+                    <span class="event-date">Fri, 9 Feb 2026 · 3–4 PM</span>
+                    <h3>Offering Gifts to Customers</h3>
+                    <p class="event-details">Recognizing most engaged customers and giving out rewards.</p>
+                    <button class="btn register-btn">Register</button>
+                </div>
+            </div>
+
+            <div class="event-card">
+                <img src="image/image3.png"
+                    alt="Meet the Roaster">
+                <div class="event-info">
+                    <span class="event-date">Mon, 20 Feb 2026 · 12–2 PM</span>
+                    <h3>Short time Promotion</h3>
+                    <p class="event-details">A two hour long promotion especially for subscribers.</p>
+                    <button class="btn register-btn">Register</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Form for registration -->
+        <div class="registration-form">
+            <h2>Register for Special Activities</h2>
+            <form id="eventRegistrationForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstName">First Name *</label>
+                        <input type="text" id="firstName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Last Name *</label>
+                        <input type="text" id="lastName" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="eventSelect">Preffered Activities *</label>
+                    <select id="eventSelect" class="form-group input"
+                        style="width:100%; padding:12px; border-radius:8px; border:1px solid #ccc;">
+                        <option value="">Select the activity...</option>
+                        <option value="tasting">Brewing lessons</option>
+                        <option value="pour-over">Special gifts</option>
+                        <option value="roaster">Short promotions</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Aditional requirements(optional)</label>
+                    <textarea id="message" rows="3"
+                        style="width:100%; padding:12px; border-radius:8px; border:1px solid #ccc;"></textarea>
+                </div>
+                <button type="submit" class="btn" style="width:100%; padding:15px;">Submit</button>
+            </form>
+        </div>
+
+        <!-- map -->
+        <div class="map-container">
+            <h2 style="text-align:center; margin-bottom:1.5rem;">Find Us Here</h2>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3871.7311599290133!2d33.76829647509425!3d-13.974601286440882!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1921d319b62569e3%3A0x7c3d256d72a9cb3c!2sNacit%20Lilongwe!5e0!3m2!1sen!2smw!4v1768985552320!5m2!1sen!2smw" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>"
+                allowfullscreen></iframe>
+            <p style="text-align:center; margin-top:1rem; color:#666;">
+                <i class="fas fa-map-marker-alt"></i> Chichiri, Blantyre 3, Malawi
+            </p>
+        </div>
+    </main>
+
+    <!-- my footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-section">
+                <h4>The Coffee Shop</h4>
+                <p>Bean Boutique existed for one week.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+                <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
+            </div>
+            <div class="footer-section">
+                <h4>Reach To Us</h4>
+                <p>Chichiri, Blantyre, Malawi</p>
+                <p>Active Mon‑Fri 8am‑5pm</p>
+            </div>
+        </div>
+        <p class="copyright">&copy; MJKDube'S Bean Boutique 2026.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

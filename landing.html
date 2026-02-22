@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MJKDube landing page</title>
+    <link rel="stylesheet" href="design.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  
+</head>
+<body>
+    
+    <!--My navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="landing.html" class="logo">Coffee Shop</a>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="landing.html">Home</a></li>
+                <li><a href="pick_coffee.html">Picking Coffee</a></li>
+                <li><a href="machines.html">Brewery Machines</a></li>
+                <li><a href="activities.html">Activities & Events</a></li>
+                <li><a href="basket.html">Basket🛒 <span class="cart-count">0</span></a></li>
+                <li><a href="services.html">Unique services</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- intro Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Welcome to MJKDube Bean Boutique</h1>
+            <p>MJKDube Bean Boutique is a Malawian trusted Coffee Shop that is ideal at brewing, providing quality services and best beans. Our Coffee is well roasted by our Professionals.</p>
+            <a href="pick_coffee.html" class="btn">Taste Our Coffee</a>
+        </div>
+    </header>
+
+    <!-- Homepage Slideshow -->
+    <div class="container">
+        <div class="slideshow-container">
+            <div class="slides" id="slides">
+
+                <!-- first slide -->
+                <div class="slide">
+                    <img src="image/image1.png" 
+                         alt="Fresh coffee beans">
+                    <div class="slide-content">
+                        <h2>Malawi Coffee Season</h2>
+                        <p>Locally brewed Coffee‑light from Malawi‑In the city of Blantyre.</p>
+                        <a href="pick_coffee.html" class="btn">Just Try</a>
+                    </div>
+                </div>
+                
+                <!-- Second slide -->
+                <div class="slide">
+                    <img src="image/image2.png" 
+                         alt="Brewing equipment">
+                    <div class="slide-content">
+                        <h2>Powerful Brewing Machines</h2>
+                        <p>Our Machines are reliable‑and efficient.</p>
+                        <a href="machines.html" class="btn">MJKDube Shops</a>
+                    </div>
+                </div>
+                
+                <!-- third slide -->
+                <div class="slide">
+                    <img src="image/image3.png" 
+                         alt="Coffee workshop">
+                    <div class="slide-content">
+                        <h2>Shop's Activities</h2>
+                        <p>We condust several activities‑and competitions.</p>
+                        <a href="activities.html" class="btn">Get Registered</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Nav buttons -->
+            <div class="slideshow-nav">
+                <button id="prevSlide"><i class="fas fa-chevron-left"></i></button>
+                <button id="nextSlide"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            
+            <!-- slideshow dots -->
+            <div class="slideshow-dots" id="slideDots">
+            </div>
+            
+            <!-- slides summing -->
+            <div class="slideshow-indicators">
+                <span id="currentSlide">1</span> / <span id="totalSlides">3</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- inclusions part -->
+    <section class="featured container">
+        <h2>What's Coming Next</h2>
+        <div class="featured-grid">
+            <div class="card">
+                <img src="image/image4.png" 
+                     alt="Coffee Blend">
+                <div class="card-content">
+                    <h3>Exclusive Services</h3>
+                    <p>Delicious coffee‑for all people‑regardless.</p>
+                    <a href="pick_coffee.html" class="btn">Don't Miss</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="image/image5.png" 
+                     alt="Brewing Workshop">
+                <div class="card-content">
+                    <h3>Brewing Lesson's</h3>
+                    <p>Our Professionals‑teaches people‑on how to make best coffee.</p>
+                    <a href="activities.html" class="btn">Check More</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="image/image6.png" 
+                     alt="Coffee Grinder">
+                <div class="card-content">
+                    <h3>Latest Products</h3>
+                    <p>Newly imported Machines–ideal for high quality Coffee.</p>
+                    <a href="machines.html" class="btn">Let's Enjoy</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats part -->
+    <section class="container">
+        <div class="stats">
+            <div class="stat-item">
+                <span class="stat-number">21+</span>
+                <span class="stat-label">Coffee Sizes</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">301+</span>
+                <span class="stat-label">Customer Engagement</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">3</span>
+                <span class="stat-label">Weekly Lessons</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">48</span>
+                <span class="stat-label">Customer Recommendations</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- informative part -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Please Engage With Us</h2>
+            <p>Subscribe and get the latest update on upcoming events.</p>
+            <div class="cta-buttons">
+                <a href="#newsletterBtn" class="cta-btn" id="newsletterCtaBtn">
+                    <i class="fas fa-envelope"></i> Enjoy Promotions
+                </a>
+                <a href="services.html" class="cta-btn secondary">
+                    <i class="fas fa-gift"></i> Get Gifts
+                </a>
+                <a href="activities.html" class="cta-btn secondary">
+                    <i class="fas fa-calendar"></i> Enjoy Activities
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter-cta">
+        <div class="container">
+            <p>Are You Knew? <a href="#" id="newsletterBtn">Please Join</a> and receive a special gift!</p>
+        </div>
+    </section>
+
+    <!-- pop-up -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal">
+            <h3>Welcome to Bean Boutique!</h3>
+            <p>Get 10% off your first purchase when you subscribe to our newsletter.</p>
+            <form id="newsletterForm">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn">Subscribe & Save</button>
+            </form>
+            <button class="close-modal" id="closeModal">&times;</button>
+        </div>
+    </div>
+
+    <!--My footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-section">
+                <h4>The Coffee Shop</h4>
+                <p>Bean Boutique existed for one week.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+                <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
+            </div>
+            <div class="footer-section">
+                <h4>Reach To Us</h4>
+                <p>Chichiri, Blantyre, Malawi</p>
+                <p>Active Mon‑Fri 8am‑5pm</p>
+            </div>
+        </div>
+        <p class="copyright">&copy; MJKDube'S Bean Boutique 2026.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="slideshow-plugin.js"></script>
+</body>
+</html>

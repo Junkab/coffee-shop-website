@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MJKDube Shopping basket</title>
+    <link rel="stylesheet" href="design.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- my navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="landing.html" class="logo">Coffee Shop</a>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="landing.html">Home</a></li>
+                <li><a href="pick_coffee.html">Picking Coffee</a></li>
+                <li><a href="machines.html">Brewery Machines</a></li>
+                <li><a href="activities.html">Activities & Events</a></li>
+                <li><a href="basket.html" class="active">Basket🛒 <span class="cart-count">0</span></a></li>
+                <li><a href="services.html">Unique Services</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- introductory section -->
+    <main class="cart-container">
+        <div class="cart-header">
+            <h1>Your Shopping Basket</h1>
+            <p>Always double check your items before hand</p>
+        </div>
+
+        <!-- Empty basket -->
+        <div class="cart-empty" id="emptyCart">
+            <i class="fas fa-shopping-cart"></i>
+            <h3>Your basket is empty</h3>
+            <p>Put in your basket some  coffee please!</p>
+            <a href="pick_coffee.html" class="btn" style="margin-top:1rem;">Browse Coffee</a>
+        </div>
+
+        <!-- basket items table -->
+        <table class="cart-table" id="cartTable" style="display:none;">
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Total</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="cartItems">
+            </tbody>
+        </table>
+
+        <!-- basket totals -->
+        <div class="cart-summary" id="cartSummary" style="display:none;">
+            <h3>Order Summary</h3>
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <span id="subtotal">Mkw 0.00</span>
+            </div>
+            <div class="summary-row">
+                <span>Shipping</span>
+                <span>Mkw 3.99</span>
+            </div>
+            <div class="summary-row total">
+                <span>Total</span>
+                <span id="total">Mkw 3.99</span>
+            </div>
+            <button class="btn checkout-btn" id="checkoutBtn">Continue to Checkout</button>
+            <p style="text-align:center; margin-top:1rem; font-size:0.9rem; color:#666;">
+                <i class="fas fa-lock"></i> No worries – your info is safe
+            </p>
+        </div>
+
+        <div class="continue-shopping">
+            <a href="pick_coffee.html"><i class="fas fa-arrow-left"></i> Proceed Here</a>
+        </div>
+    </main>
+
+    <!-- my footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-section">
+                <h4>The Coffee Shop</h4>
+                <p>Bean Boutique existed for one week.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+                <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
+            </div>
+            <div class="footer-section">
+                <h4>Reach To Us</h4>
+                <p>Chichiri, Blantyre, Malawi</p>
+                <p>Active Mon‑Fri 8am‑5pm</p>
+            </div>
+        </div>
+        <p class="copyright">&copy; MJKDube'S Bean Boutique 2026.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
+
+<script>
+    // cart smooth simulation
+    let cart = JSON.parse(localStorage.getItem('beanBoutiqueCart')) || [];
+
+    function updateCartDisplay() {
+        const cartItems = document.getElementById('cartItems');
+        const emptyCart = document.getElementById('emptyCart');
+        const cartTable = document.getElementById('cartTable');
+        const cartSummary = document.getElementById('cartSummary');
+        const cartCount = document.querySelector('.cart-count');
+
+        if (cart.length === 0) {
+            emptyCart.style.display = 'block';
+            cartTable.style.display = 'none';
+            cartSummary.style.display = 'none';
+            cartCount.textContent = '0';
+            return;
+        }
+
+        emptyCart.style.display = 'none';
+        cartTable.style.display = 'table';
+        cartSummary.style.display = 'block';
+        cartCount.textContent = cart.length;
+
+        // Clear table
+        cartItems.innerHTML = '';
+
+        let subtotal = 0;
+
+        cart.forEach((item, index) => {
+            const itemTotal = item.price * item.quantity;
+            subtotal += itemTotal;
+
+            const row = document.createElement('tr');
+            row.innerHTML = `
+                    <td class="cart-item">
+                        <img src="${item.image}" alt="${item.name}">
+                        <strong>${item.name}</strong>
+                    </td>
+                    <td>MKW ${item.price.toFixed(2)}</td>
+                    <td>
+                        <div class="quantity-control">
+                            <button class="qty-btn minus" data-index="${index}">−</button>
+                            <span>${item.quantity}</span>
+                            <button class="qty-btn plus" data-index="${index}">+</button>
+                        </div>
+                    </td>
+                    <td>Mkw ${itemTotal.toFixed(2)}</td>
+                    <td><button class="remove-btn" data-index="${index}"><i class="fas fa-trash"></i></button></td>
+                `;
+            cartItems.appendChild(row);
+        });
+
+        const total = subtotal + 3.99;
+        document.getElementById('subtotal').textContent = `Mkw ${subtotal.toFixed(2)}`;
+        document.getElementById('total').textContent = `Mkw ${total.toFixed(2)}`;
+
+        // Add event
+        document.querySelectorAll('.minus').forEach(btn => {
+            btn.addEventListener('click', function () {
+                const index = this.getAttribute('data-index');
+                if (cart[index].quantity > 1) {
+                    cart[index].quantity--;
+                    updateCart();
+                }
+            });
+        });
+
+        document.querySelectorAll('.plus').forEach(btn => {
+            btn.addEventListener('click', function () {
+                const index = this.getAttribute('data-index');
+                cart[index].quantity++;
+                updateCart();
+            });
+        });
+
+        document.querySelectorAll('.remove-btn').forEach(btn => {
+            btn.addEventListener('click', function () {
+                const index = this.getAttribute('data-index');
+                cart.splice(index, 1);
+                updateCart();
+            });
+        });
+    }
+
+    function updateCart() {
+        localStorage.setItem('beanBoutiqueCart', JSON.stringify(cart));
+        updateCartDisplay();
+    }
+
+    // Check button
+    document.getElementById('checkoutBtn').addEventListener('click', function () {
+        alert('Checkout functionality would be integrated with a payment gateway like Stripe or PayPal in a real implementation.');
+    });
+
+    // basket initialization
+    if (cart.length === 0) {
+        cart = [
+            { name: 'Malawian', price: 12.99, quantity: 1, image: 'https://images.unsplash.com/photo-1498804103079-a6351b050096?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80' },
+            { name: 'Nigerian', price: 29.99, quantity: 1, image: 'https://images.unsplash.com/photo-1511920170033-f8396924c348?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80' }
+        ];
+        updateCart();
+    } else {
+        updateCartDisplay();
+    }
+</script>
+<script src="script.js"></script>
+</body>
+
+</html>

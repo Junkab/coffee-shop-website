@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MJKDube Coffee Picking</title>
+    <link rel="stylesheet" href="design.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- my navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="landing.html" class="logo">Coffee Shop</a>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="landing.html">Home</a></li>
+                <li><a href="pick_coffee.html" class="active">Picking Coffee</a></li>
+                <li><a href="machines.html">Brewery Machines</a></li>
+                <li><a href="activities.html">Activities & Events</a></li>
+                <li><a href="basket.html">Basket🛒 <span class="cart-count">0</span></a></li>
+                <li><a href="services.html">Unique Services</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- introductory part -->
+    <main class="container">
+        <div class="coffee-header">
+            <h1>Latest Coffee Picking</h1>
+            <p>High quality coffee‑from Malawi‑made in Blantyre.</p>
+        </div>
+
+        <!-- Animated searching section -->
+        <div class="search-box">
+            <i class="fas fa-search"></i>
+            <input type="text" id="searchInput" placeholder="Search coffees by name, origin, or notes...">
+        </div>
+
+        <!-- coffee category section -->
+        <div class="coffee-grid" id="coffeeGrid">
+            <div class="coffee-card" data-name="Ethiopian Yirgacheffe" data-origin="Ethiopia"
+                data-notes="floral citrus">
+                <img src="image/image1.png" alt="Malawian Number One Coffee" class="coffee-image" loading="lazy" width="300" height="300">
+                <h2>Malawian Number One</h2>
+                <p class="origin">From: Malawi</p>
+                <p><strong>Brew method:</strong> Traditional pressing</p>
+                <button class="btn add-to-cart">Add to Basket</button>
+            </div>
+            <div class="coffee-card" data-name="Colombian Supremo" data-origin="Colombia" data-notes="chocolate nutty">
+                <img src="image/image6.png" alt="Nigerian Taste Coffee" class="coffee-image" loading="lazy" width="300" height="300">
+                <h3>Nigerian Taste</h3>
+                <p class="origin">From: Nigeria</p>
+                <p><strong>Brew method:</strong> Modern press</p>
+                <button class="btn add-to-cart">Add to Basket</button>
+            </div>
+            <div class="coffee-card" data-name="Sumatra Mandheling" data-origin="Indonesia" data-notes="earthy spicy">
+                <img src="image/image8.png" alt="American Flavour Coffee" class="coffee-image" loading="lazy" width="300" height="300">
+                <h4>American Flavour</h4>
+                <p class="origin">From: America</p>
+                <p><strong>Brew method:</strong> Automated Grinders</p>
+                <button class="btn add-to-cart">Add to Basket</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- my footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-section">
+                <h4>The Coffee Shop</h4>
+                <p>Bean Boutique existed for one week.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+                <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
+            </div>
+            <div class="footer-section">
+                <h4>Reach To Us</h4>
+                <p>Chichiri, Blantyre, Malawi</p>
+                <p>Active Mon‑Fri 8am‑5pm</p>
+            </div>
+        </div>
+        <p class="copyright">&copy; MJKDube'S Bean Boutique 2026.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
